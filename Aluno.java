@@ -8,8 +8,12 @@ public class Aluno {
         this.prontuario = prontuario;
         this.nome = nome;
     }
-    public Aluno (){
-        
+    public Aluno (){}
+
+    
+    public Aluno(String prontuario) {
+        this.prontuario = prontuario;
+   
     }
 
     public void estudar() {
